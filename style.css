@@ -1,12 +1,12 @@
 body{ 
-    background-color: rgb(117, 86, 205);
+    background-color: rgb(117, 190, 231);
 }
 
 .projects-section {
-    background-color:  rgb(245, 245, 245);
+    background-color:  rgb(139, 114, 114);
     padding: 20px;
     margin: 50px 0;
-    border: 2px solid rgb(70, 70, 153);
+    border: 2px solid rgb(77, 77, 136);
     border-radius: 10px;
 
 }
@@ -20,9 +20,9 @@ body{
 
 
 .project-box {
-    background-color: rgb(176, 144, 228);
+    background-color: rgba(131, 146, 240, 0.43);
     padding: 10px;
-    border: 2px solid rgb(206, 149, 221);
+    border: 2px solid rgb(51, 97, 120);
     border-radius: 25px;
     flex: 1 1 180px;
 
@@ -31,7 +31,7 @@ body{
 
 .project-box h3 {
     margin-top: 0;
-    color: #8c3ce3;
+    color: #b6deee;
 }
 
 
@@ -40,13 +40,13 @@ body{
 }
 
 button {
-    background-color: rgb(146, 109, 168);
+    background-color: rgb(127, 201, 223);
     padding: 10px;
-    border: 2px solid rgb(77, 35, 87);
+    border: 2px solid rgb(35, 71, 87);
     border-radius: 118px;
     height: 40px;
     width: 80px;
-    color:  rgb(255, 250, 251);
+    color:  rgb(3, 4, 4);
     font-size: 10px;
     cursor: pointer;
 }
