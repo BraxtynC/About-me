@@ -50,3 +50,16 @@ button {
     font-size: 10px;
     cursor: pointer;
 }
+.flower{
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+}
+
+.flower img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 4px solid white;
+    border-radius: 12px;
+}
